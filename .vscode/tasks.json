@@ -1,0 +1,35 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build X-Plane Plugin",
+            "type": "shell",
+            "command": "M:/MSYS/install/mingw64/bin/mingw32-make.exe",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": "build",
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "Build and Deploy X-Plane Plugin",
+            "dependsOn": "Build X-Plane Plugin",
+            "dependsOrder": "sequence",
+            "type": "shell",
+            "command": "Copy-Item",
+            "args": [
+                "-Force",
+                "${workspaceFolder}\\build\\win_x64.xpl",
+                "M:\\SteamLibrary\\steamapps\\common\\X-Plane 12\\Resources\\plugins\\SimLink\\64\\win.xpl"
+            ],
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "windows-gcc-x64",
+      "compilerPath": "M:/MSYS/install/mingw64/bin/g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "defines": [
+        "APL=0",
+        "IBM=1",
+        "LIN=0",
+        "_WIN32_WINNT=0x0A00",
+        "XPLM200=1",
+        "XPLM210=1",
+        "XPLM300=1",
+        "XPLM301=1",
+        "XPLM303=1",
+        "XPLM400=1",
+        "XPLM410=1",
+        "XPLM411=1",
+        "XPLM420=1"
+      ],
+      "includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/include",
+        "${env:USERPROFILE}/Documents/Projects/XPL-SDK/CHeaders/XPLM",
+        "${env:USERPROFILE}/Documents/Projects/XPL-SDK/CHeaders/Widgets"
+      ]
+    }
+  ]
+}
