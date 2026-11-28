@@ -118,6 +118,10 @@ void spout_renderer::Shutdown()
         spout = nullptr;
     }
 
+    if (src_tex != 0) {
+        glDeleteTextures(1, &src_tex);
+    }
+
     src_tex = 0;
     src_W = 0;
     src_H = 0;
